@@ -14,7 +14,7 @@ backupS3:
 nextcloud:
   replicaCount: 1
   image:
-    tag: 34-apache
+    tag: 35-apache
     pullPolicy: Always
   nextcloud:
     host: balve.garmeres.com
