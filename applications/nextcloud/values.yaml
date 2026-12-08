@@ -13,7 +13,7 @@ backupS3:
 
 nextcloud:
   image:
-    tag: 33-apache
+    tag: 34-apache
     pullPolicy: Always
   nextcloud:
     host: balve.garmeres.com
