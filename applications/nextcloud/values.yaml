@@ -109,11 +109,6 @@ nextcloud:
         limits:
           memory: 1536Mi
           cpu: 750m
-      configuration: |-
-        [mysqld]
-        tmp_table_size=256M
-        max_heap_table_size=256M
-        innodb_log_file_size=256M
 
   redis:
     enabled: true
