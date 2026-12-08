@@ -12,7 +12,7 @@ backupS3:
     secretKey: S3_SECRET_ACCESS_KEY
 
 nextcloud:
-  replicaCount: 0
+  replicaCount: 1
   image:
     tag: 34-apache
     pullPolicy: Always
