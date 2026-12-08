@@ -12,9 +12,9 @@ backupS3:
     secretKey: S3_SECRET_ACCESS_KEY
 
 nextcloud:
-  replicaCount: 0
+  replicaCount: 1
   image:
-    tag: 35-apache
+    tag: 34-apache
     pullPolicy: Always
   nextcloud:
     host: balve.garmeres.com
@@ -94,7 +94,7 @@ nextcloud:
       passwordKey: mariadb-password
 
   mariadb:
-    enabled: false
+    enabled: true
     auth:
       database: nextcloud
       username: nextcloud
