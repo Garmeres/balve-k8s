@@ -94,7 +94,7 @@ nextcloud:
       passwordKey: mariadb-password
 
   mariadb:
-    enabled: true
+    enabled: false
     auth:
       database: nextcloud
       username: nextcloud
